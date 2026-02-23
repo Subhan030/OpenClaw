@@ -1,0 +1,1 @@
+# No external dependencies — uses subprocess + gh CLI

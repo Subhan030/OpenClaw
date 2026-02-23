@@ -1,0 +1,3 @@
+# Email skill uses Python standard library only.
+# No external packages required.
+# (smtplib, imaplib, email are built-in)
